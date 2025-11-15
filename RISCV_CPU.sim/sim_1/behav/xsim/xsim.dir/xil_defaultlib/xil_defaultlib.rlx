@@ -1,0 +1,18 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sim_1/new/CPUTest.v,1746501985,verilog,,,,CPUTest,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/CPU.v,1746501997,verilog,,D:/Project/HDL/RISCV_CPU/test_bench.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,CPU,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/DFF.v,1746421382,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Executer.v,,DFF,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Executer.v,1747035427,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instruction_decoder.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,Executer,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instruction_decoder.v,1746502001,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instruction_fetch.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,Instruction_decoder,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instruction_fetch.v,1746502006,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/PC_reg.v,,Instruction_fetch,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,1746956358,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v;D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/DFF.v,,,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/PC_reg.v,1746501986,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/ROM.v,,PC_reg,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/ROM.v,1746446440,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/id_ex.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,ROM,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/id_ex.v,1746501999,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/if_id.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,id_ex,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/if_id.v,1746502052,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/regs.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,if_id,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/regs.v,1747146493,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/CPU.v,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sources_1/new/Instructions.v,regs,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
+D:/Project/HDL/RISCV_CPU/test_bench.v,1747146526,verilog,,D:/Project/HDL/RISCV_CPU/RISCV_CPU.srcs/sim_1/new/CPUTest.v,,tb,,,../../../../RISCV_CPU.srcs/sources_1/new,,,,,
